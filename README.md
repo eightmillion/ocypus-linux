@@ -6,6 +6,24 @@ vendor's software, WADs, images, bundled executables, or themes. Supply your own
 unaltered official Ocypus Display installer or installed resources. Do not publish
 the resulting local package unless you have permission to redistribute those resources.
 
+## Disclaimer
+
+This is an independent, community-developed project. It is not affiliated with,
+endorsed by, sponsored by, or supported by Ocypus or its software suppliers.
+Product names and trademarks belong to their respective owners.
+
+This installer requires a legitimate, separately obtained copy of the official
+Ocypus Display software. It modifies that copy locally for Linux compatibility.
+No vendor application, firmware, artwork, or themes are distributed here. The
+MIT license applies only to this project's original code and documentation;
+third-party software remains subject to its own license and terms.
+
+This is experimental software provided as-is, without warranty. Hardware
+monitoring values may be incomplete or inaccurate; do not rely on them for
+thermal protection or safety-critical decisions. Back up your configuration
+and use at your own risk. This project does not provide firmware updates or
+guarantee compatibility with every device or future vendor release.
+
 ## Prerequisites
 
 A Linux desktop with Node.js (a current supported release, preferably 22 or newer),
@@ -137,3 +155,7 @@ Keep its local service on loopback; do not publish the internal HTTP server.
 
 If anything fails, report the exact error, distribution, Node version, Electron
 version and USB ID. Keep the existing working installation as a fallback.
+
+## License
+
+The original code and documentation in this repository are released under the [MIT License](LICENSE).
