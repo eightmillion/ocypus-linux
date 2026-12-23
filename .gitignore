@@ -1,0 +1,17 @@
+# Vendor files and generated local installations must not be committed.
+/app/
+/runtime/
+/resources/
+/build/
+/dist/
+/node_modules/
+__pycache__/
+*.pyc
+*.asar
+*.asar.unpacked/
+*.exe
+*.dll
+*.zip
+*.tar.gz
+*.AppImage
+.env
